@@ -1,0 +1,4 @@
+# No runtime dependencies — Mars Rover uses the Python standard library only.
+
+# Development dependencies (optional, for running tests):
+# pytest>=7.0.0
